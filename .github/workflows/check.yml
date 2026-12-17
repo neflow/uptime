@@ -33,7 +33,7 @@ jobs:
           check https://www.scrmaps.com/            "SCRMaps"
           check https://www.scrmaps.com/cr2         "</html>"
           check https://www.scrmaps.com/cr          "</html>"
-          check https://www.scrmaps.com/api/auth/session "{"
+          check https://www.scrmaps.com/api/auth/session "null"   # signed out: the auth API answers null
           check https://neflow.com/                 "NEFLOW"
           check https://neflow.com/jw               "</html>"
           exit $fail
