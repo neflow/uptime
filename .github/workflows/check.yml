@@ -36,6 +36,8 @@ jobs:
           check https://www.scrmaps.com/api/auth/session "null"   # signed out: the auth API answers null
           check https://neflow.com/                 "NEFLOW"
           check https://neflow.com/jw               "</html>"
+          check https://www.smartgeneinc.com/       "SmartGene"
+          check https://www.smartgeneinc.com/en     "SmartGene"
           exit $fail
 
   # GitHub turns off scheduled workflows in a public repo after 60 days with
